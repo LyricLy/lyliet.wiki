@@ -1,0 +1,1 @@
+This is a specification for the Ly subset targeted by Lyliet, as the official documentation is outdated and vague in places.

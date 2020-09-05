@@ -1,1 +1,1 @@
-Welcome to the lyliet wiki!
+Welcome to the Lyliet wiki! The specification can be found at [[Lyliet specification]].
